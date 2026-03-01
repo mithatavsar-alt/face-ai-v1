@@ -1,0 +1,58 @@
+{
+    "templates": [
+        {
+            "id": "follow_up_3d",
+            "type": "follow_up",
+            "typeTR": "Kontrol Randevusu",
+            "name": "3 Gün Sonra Kontrol",
+            "daysAfter": 3,
+            "message": "Sayın {{hasta_adi}}, {{islem_tarihi}} tarihinde yapılan {{islem_adi}} işleminizin 3. gün kontrolü hatırlatılır. Herhangi bir şikayetiniz varsa lütfen bildiriniz. Sağlıklı günler dileriz. — Dr. Müjde Ocak Estetik",
+            "whatsappTemplate": true
+        },
+        {
+            "id": "follow_up_7d",
+            "type": "follow_up",
+            "typeTR": "Kontrol Randevusu",
+            "name": "1 Hafta Sonra Kontrol",
+            "daysAfter": 7,
+            "message": "Sayın {{hasta_adi}}, {{islem_tarihi}} tarihinde yapılan {{islem_adi}} işleminizin 1 haftalık kontrolü hatırlatılır. Kontrol randevunuz: {{randevu_tarihi}} {{randevu_saati}}. — Dr. Müjde Ocak Estetik",
+            "whatsappTemplate": true
+        },
+        {
+            "id": "follow_up_30d",
+            "type": "follow_up",
+            "typeTR": "Kontrol Randevusu",
+            "name": "1 Ay Sonra Kontrol",
+            "daysAfter": 30,
+            "message": "Sayın {{hasta_adi}}, {{islem_adi}} işleminizin 1 aylık değerlendirmesi için randevunuzu hatırlatırız. Sonuçlarınızı birlikte değerlendirelim. — Dr. Müjde Ocak Estetik",
+            "whatsappTemplate": true
+        },
+        {
+            "id": "lab_recheck_90d",
+            "type": "lab_recheck",
+            "typeTR": "Tahlil Yenileme",
+            "name": "Tahlil Yenileme (90 Gün)",
+            "daysAfter": 90,
+            "message": "Sayın {{hasta_adi}}, tahlil sonuçlarınızın güncellenmesi gerekmektedir. Lütfen aşağıdaki tahlilleri yaptırarak sonuçlarınızı bize iletin: {{tahlil_listesi}}. — Dr. Müjde Ocak Estetik",
+            "whatsappTemplate": true
+        },
+        {
+            "id": "next_session",
+            "type": "next_session",
+            "typeTR": "Sonraki Seans",
+            "name": "Sonraki Seans Hatırlatma",
+            "daysAfter": null,
+            "message": "Sayın {{hasta_adi}}, sonraki seans randevunuz: {{randevu_tarihi}} saat {{randevu_saati}}. İşlem öncesi: su tüketimini artırın, aspirin/kan sulandırıcı kullanmayın. — Dr. Müjde Ocak Estetik",
+            "whatsappTemplate": true
+        },
+        {
+            "id": "birthday",
+            "type": "custom",
+            "typeTR": "Özel Mesaj",
+            "name": "Doğum Günü",
+            "daysAfter": null,
+            "message": "Sayın {{hasta_adi}}, doğum gününüzü en içten dileklerimizle kutlarız! 🎂 Sağlıklı, mutlu ve güzel günler dileriz. — Dr. Müjde Ocak Estetik",
+            "whatsappTemplate": true
+        }
+    ]
+}

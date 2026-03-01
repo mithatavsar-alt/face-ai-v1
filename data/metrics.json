@@ -1,0 +1,190 @@
+[
+  {
+    "timestamp": "2026-02-28T23:21:07.203Z",
+    "inferenceMs": 2636,
+    "faceCount": 1,
+    "landmarkCount": 478,
+    "imageWidth": 900,
+    "imageHeight": 1600,
+    "qualityFlags": {
+      "hasface": true,
+      "isSingleFace": true,
+      "resolutionOk": true,
+      "brightnessOk": true,
+      "faceSize": "ok",
+      "overallPass": true,
+      "warnings": []
+    },
+    "serverTimestamp": "2026-02-28T23:21:07.521Z"
+  },
+  {
+    "timestamp": "2026-02-28T23:35:06.686Z",
+    "inferenceMs": 2999,
+    "faceCount": 1,
+    "landmarkCount": 478,
+    "imageWidth": 253,
+    "imageHeight": 390,
+    "qualityFlags": {
+      "hasface": true,
+      "isSingleFace": true,
+      "resolutionOk": false,
+      "brightnessOk": true,
+      "faceSize": "ok",
+      "overallPass": false,
+      "warnings": [
+        "Çözünürlük düşük (min 400px). Mevcut: 253×390"
+      ]
+    },
+    "serverTimestamp": "2026-02-28T23:35:06.719Z"
+  },
+  {
+    "timestamp": "2026-03-01T10:19:19.126Z",
+    "inferenceMs": 212,
+    "faceCount": 1,
+    "landmarkCount": 478,
+    "imageWidth": 253,
+    "imageHeight": 390,
+    "qualityFlags": {
+      "hasface": true,
+      "isSingleFace": true,
+      "resolutionOk": false,
+      "brightnessOk": true,
+      "faceSize": "ok",
+      "overallPass": false,
+      "warnings": [
+        "Çözünürlük düşük (min 400px). Mevcut: 253×390"
+      ]
+    },
+    "serverTimestamp": "2026-03-01T10:19:19.322Z"
+  },
+  {
+    "timestamp": "2026-03-01T10:19:43.188Z",
+    "inferenceMs": 27,
+    "faceCount": 1,
+    "landmarkCount": 478,
+    "imageWidth": 253,
+    "imageHeight": 390,
+    "qualityFlags": {
+      "hasface": true,
+      "isSingleFace": true,
+      "resolutionOk": false,
+      "brightnessOk": true,
+      "faceSize": "ok",
+      "overallPass": false,
+      "warnings": [
+        "Çözünürlük düşük (min 400px). Mevcut: 253×390"
+      ]
+    },
+    "serverTimestamp": "2026-03-01T10:19:43.201Z"
+  },
+  {
+    "timestamp": "2026-03-01T10:20:51.001Z",
+    "inferenceMs": 25,
+    "faceCount": 1,
+    "landmarkCount": 478,
+    "imageWidth": 253,
+    "imageHeight": 390,
+    "qualityFlags": {
+      "hasface": true,
+      "isSingleFace": true,
+      "resolutionOk": false,
+      "brightnessOk": true,
+      "faceSize": "ok",
+      "overallPass": false,
+      "warnings": [
+        "Çözünürlük düşük (min 400px). Mevcut: 253×390"
+      ]
+    },
+    "serverTimestamp": "2026-03-01T10:20:51.012Z"
+  },
+  {
+    "timestamp": "2026-03-01T10:22:03.075Z",
+    "inferenceMs": 53,
+    "faceCount": 1,
+    "landmarkCount": 478,
+    "imageWidth": 900,
+    "imageHeight": 1600,
+    "qualityFlags": {
+      "hasface": true,
+      "isSingleFace": true,
+      "resolutionOk": true,
+      "brightnessOk": true,
+      "faceSize": "ok",
+      "overallPass": true,
+      "warnings": []
+    },
+    "serverTimestamp": "2026-03-01T10:22:03.087Z"
+  },
+  {
+    "timestamp": "2026-03-01T10:50:37.211Z",
+    "inferenceMs": 46,
+    "faceCount": 1,
+    "landmarkCount": 478,
+    "imageWidth": 900,
+    "imageHeight": 1600,
+    "qualityFlags": {
+      "hasface": true,
+      "isSingleFace": true,
+      "resolutionOk": true,
+      "brightnessOk": true,
+      "faceSize": "ok",
+      "overallPass": true,
+      "warnings": []
+    },
+    "serverTimestamp": "2026-03-01T10:50:37.222Z"
+  },
+  {
+    "timestamp": "2026-03-01T11:47:36.760Z",
+    "inferenceMs": 52,
+    "faceCount": 1,
+    "landmarkCount": 478,
+    "imageWidth": 900,
+    "imageHeight": 1600,
+    "qualityFlags": {
+      "hasface": true,
+      "isSingleFace": true,
+      "resolutionOk": true,
+      "brightnessOk": true,
+      "faceSize": "ok",
+      "overallPass": true,
+      "warnings": []
+    },
+    "serverTimestamp": "2026-03-01T11:47:36.806Z"
+  },
+  {
+    "timestamp": "2026-03-01T11:48:02.207Z",
+    "inferenceMs": 46,
+    "faceCount": 1,
+    "landmarkCount": 478,
+    "imageWidth": 900,
+    "imageHeight": 1600,
+    "qualityFlags": {
+      "hasface": true,
+      "isSingleFace": true,
+      "resolutionOk": true,
+      "brightnessOk": true,
+      "faceSize": "ok",
+      "overallPass": true,
+      "warnings": []
+    },
+    "serverTimestamp": "2026-03-01T11:48:02.217Z"
+  },
+  {
+    "timestamp": "2026-03-01T11:49:38.858Z",
+    "inferenceMs": 43,
+    "faceCount": 1,
+    "landmarkCount": 478,
+    "imageWidth": 900,
+    "imageHeight": 1600,
+    "qualityFlags": {
+      "hasface": true,
+      "isSingleFace": true,
+      "resolutionOk": true,
+      "brightnessOk": true,
+      "faceSize": "ok",
+      "overallPass": true,
+      "warnings": []
+    },
+    "serverTimestamp": "2026-03-01T11:49:38.872Z"
+  }
+]

@@ -1,0 +1,130 @@
+{
+    "groups": [
+        {
+            "ageRange": "20-35",
+            "gender": "K",
+            "symmetry": {
+                "mean": 82,
+                "std": 6
+            },
+            "proportions": {
+                "mean": 75,
+                "std": 8
+            },
+            "balance": {
+                "mean": 78,
+                "std": 7
+            },
+            "harmonyRange": {
+                "low": 62,
+                "median": 78,
+                "high": 88
+            }
+        },
+        {
+            "ageRange": "20-35",
+            "gender": "E",
+            "symmetry": {
+                "mean": 80,
+                "std": 7
+            },
+            "proportions": {
+                "mean": 73,
+                "std": 9
+            },
+            "balance": {
+                "mean": 76,
+                "std": 8
+            },
+            "harmonyRange": {
+                "low": 58,
+                "median": 75,
+                "high": 86
+            }
+        },
+        {
+            "ageRange": "36-50",
+            "gender": "K",
+            "symmetry": {
+                "mean": 78,
+                "std": 7
+            },
+            "proportions": {
+                "mean": 72,
+                "std": 8
+            },
+            "balance": {
+                "mean": 74,
+                "std": 7
+            },
+            "harmonyRange": {
+                "low": 56,
+                "median": 73,
+                "high": 84
+            }
+        },
+        {
+            "ageRange": "36-50",
+            "gender": "E",
+            "symmetry": {
+                "mean": 76,
+                "std": 8
+            },
+            "proportions": {
+                "mean": 70,
+                "std": 9
+            },
+            "balance": {
+                "mean": 72,
+                "std": 8
+            },
+            "harmonyRange": {
+                "low": 52,
+                "median": 70,
+                "high": 82
+            }
+        },
+        {
+            "ageRange": "51-65",
+            "gender": "K",
+            "symmetry": {
+                "mean": 74,
+                "std": 8
+            },
+            "proportions": {
+                "mean": 68,
+                "std": 9
+            },
+            "balance": {
+                "mean": 70,
+                "std": 8
+            },
+            "harmonyRange": {
+                "low": 48,
+                "median": 67,
+                "high": 80
+            }
+        },
+        {
+            "ageRange": "51-65",
+            "gender": "E",
+            "symmetry": {
+                "mean": 72,
+                "std": 9
+            },
+            "proportions": {
+                "mean": 66,
+                "std": 10
+            },
+            "balance": {
+                "mean": 68,
+                "std": 9
+            },
+            "harmonyRange": {
+                "low": 44,
+                "median": 64,
+                "high": 78
+            }
+        }
+    ]
+}

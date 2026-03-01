@@ -1,0 +1,158 @@
+{
+    "tests": [
+        {
+            "code": "TSH",
+            "name": "TSH (Tiroid Uyarıcı Hormon)",
+            "unit": "mIU/L",
+            "normalRange": {
+                "min": 0.4,
+                "max": 4.0
+            },
+            "aestheticNote": "Tiroid fonksiyon bozukluğu cilt, saç ve dolgu metabolizmasını etkiler",
+            "category": "Tiroid"
+        },
+        {
+            "code": "FT4",
+            "name": "Serbest T4",
+            "unit": "ng/dL",
+            "normalRange": {
+                "min": 0.8,
+                "max": 1.8
+            },
+            "aestheticNote": "Düşük T4 cilt kuruluğu ve ödem riskini artırır",
+            "category": "Tiroid"
+        },
+        {
+            "code": "FT3",
+            "name": "Serbest T3",
+            "unit": "pg/mL",
+            "normalRange": {
+                "min": 2.3,
+                "max": 4.2
+            },
+            "aestheticNote": "T3 eksikliğinde dolgu rezorpsiyonu hızlanabilir",
+            "category": "Tiroid"
+        },
+        {
+            "code": "VIT_D",
+            "name": "25-OH Vitamin D",
+            "unit": "ng/mL",
+            "normalRange": {
+                "min": 30,
+                "max": 100
+            },
+            "aestheticNote": "Düşük D vitamini kollajen sentezini azaltır ve yara iyileşmesini yavaşlatır",
+            "category": "Vitamin"
+        },
+        {
+            "code": "VIT_B12",
+            "name": "Vitamin B12",
+            "unit": "pg/mL",
+            "normalRange": {
+                "min": 200,
+                "max": 900
+            },
+            "aestheticNote": "B12 eksikliği hiperpigmentasyon ve sinir lezyonlarına neden olabilir",
+            "category": "Vitamin"
+        },
+        {
+            "code": "FERRITIN",
+            "name": "Ferritin",
+            "unit": "ng/mL",
+            "normalRange": {
+                "min": 12,
+                "max": 300
+            },
+            "aestheticNote": "Düşük ferritin saç dökülmesi ve cilt solgunluğu ile ilişkilidir",
+            "category": "Demir"
+        },
+        {
+            "code": "HB",
+            "name": "Hemoglobin",
+            "unit": "g/dL",
+            "normalRange": {
+                "min": 12.0,
+                "max": 17.5
+            },
+            "aestheticNote": "Anemi cilt solgunluğu ve morarma eğilimini artırır",
+            "category": "Hematoloji"
+        },
+        {
+            "code": "PLT",
+            "name": "Trombosit",
+            "unit": "x10³/µL",
+            "normalRange": {
+                "min": 150,
+                "max": 400
+            },
+            "aestheticNote": "Düşük trombosit enjeksiyon sonrası kanama riskini artırır",
+            "category": "Hematoloji"
+        },
+        {
+            "code": "INR",
+            "name": "INR",
+            "unit": "",
+            "normalRange": {
+                "min": 0.8,
+                "max": 1.2
+            },
+            "aestheticNote": "Yüksek INR kanama ve ekimoz riskini ciddi artırır — işlem kontrendike olabilir",
+            "category": "Koagülasyon"
+        },
+        {
+            "code": "CRP",
+            "name": "C-Reaktif Protein",
+            "unit": "mg/L",
+            "normalRange": {
+                "min": 0,
+                "max": 5
+            },
+            "aestheticNote": "Yüksek CRP aktif enflamasyon göstergesi — dolgu/botoks ertelenmeli",
+            "category": "Enflamasyon"
+        },
+        {
+            "code": "GLU",
+            "name": "Açlık Kan Şekeri",
+            "unit": "mg/dL",
+            "normalRange": {
+                "min": 70,
+                "max": 100
+            },
+            "aestheticNote": "Kontrol altına alınmamış diyabet yara iyileşmesini bozar",
+            "category": "Metabolizma"
+        },
+        {
+            "code": "HBA1C",
+            "name": "HbA1c",
+            "unit": "%",
+            "normalRange": {
+                "min": 4.0,
+                "max": 5.6
+            },
+            "aestheticNote": "Yüksek HbA1c kronik doku hasarı ve enfeksiyon riskini artırır",
+            "category": "Metabolizma"
+        },
+        {
+            "code": "ALT",
+            "name": "ALT (Karaciğer)",
+            "unit": "U/L",
+            "normalRange": {
+                "min": 0,
+                "max": 35
+            },
+            "aestheticNote": "Karaciğer fonksiyon bozukluğu ilaç metabolizmasını etkiler",
+            "category": "Karaciğer"
+        },
+        {
+            "code": "CREATININE",
+            "name": "Kreatinin",
+            "unit": "mg/dL",
+            "normalRange": {
+                "min": 0.6,
+                "max": 1.2
+            },
+            "aestheticNote": "Böbrek fonksiyon takibi — ödem ve dolgu komplikasyonu riski",
+            "category": "Böbrek"
+        }
+    ]
+}
